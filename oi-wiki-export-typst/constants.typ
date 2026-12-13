@@ -18,7 +18,9 @@
   en-font,
   "Noto Sans CJK SC",
 )
-#let emph-font = (en-font, "LXGW Wenkai")
+// Typst only reads the first LCID entry (typst/typst#7468), which became
+// "霞鶩文楷" (zh-TW, 0x0404) starting in v1.530.
+#let emph-font = (en-font, "霞鶩文楷")
 #let raw-font = ("DejaVu Sans Mono", "Noto Sans CJK SC")
 #let math-font = (
   "New Computer Modern Math",
